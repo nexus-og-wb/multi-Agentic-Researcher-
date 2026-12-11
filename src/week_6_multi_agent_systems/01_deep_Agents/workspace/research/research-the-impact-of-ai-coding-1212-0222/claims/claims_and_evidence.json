@@ -1,0 +1,52 @@
+[
+    {
+        "claim": "India's IT sector is shifting focus from traditional coding roles to system design and AI-related positions, with a reported drop in net hiring by ~7,000 in FY ending March 2026.",
+        "source_url": "https://www.linkedin.com/posts/pradeepkumar40_is-ai-killing-software-engineering-jobs-in-activity-7475033465009356802-VMSa",
+        "source_title": "LinkedIn Post"
+    },
+    {
+        "claim": "AI engineering roles are seeing a salary increase of 30-62% compared to standard software jobs, with entry-level salaries for AI roles now ranging from INR 8-15 LPA.",
+        "source_url": "https://blog.prepbytes.com/ai-engineering-salary-trends-in-india-roles-skill-stacks-and-hiring-expectations",
+        "source_title": "PrepBytes Blog"
+    },
+    {
+        "claim": "LinkedIn's report indicates that AI Engineer and Prompt Engineer are among the fastest-growing roles in India, reflecting a significant shift in hiring trends.",
+        "source_url": "https://pwskills.com/blog/web-development/linkedin-jobs-on-the-rise-india-angle-on-software-engineer-hiring",
+        "source_title": "PW Skills Blog"
+    },
+    {
+        "claim": "Approximately 20% of traditional software jobs in India are at risk due to AI automation, leading to a decline in conventional hiring practices.",
+        "source_url": "https://economictimes.indiatimes.com/topic/impact-of-ai-on-software-engineering-jobs",
+        "source_title": "Economic Times"
+    },
+    {
+        "claim": "The demand for AI skills is becoming a core requirement across various software engineering roles, with companies prioritizing candidates who can integrate AI tools into their workflows.",
+        "source_url": "https://www.guvi.in/blog/software-development-jobs-in-india",
+        "source_title": "Guvi Blog"
+    },
+    {
+        "claim": "AI adoption in India’s IT and BPO sectors is focused on automating repetitive tasks and enhancing productivity through AI-powered coding assistants.",
+        "source_url": "https://www.researchgate.net/publication/392228305_AI_and_the_Future_of_Employment_in_India's_ITand_BPO_Industry",
+        "source_title": "ResearchGate"
+    },
+    {
+        "claim": "Companies like BHub are using generative AI for code writing and task automation, improving task completion speed significantly.",
+        "source_url": "https://thedocs.worldbank.org/en/doc/eb0c4ff411fe0b8cca09c4587ba27eb7-0050062026/original/AI-Adoption-Among-Frontier-Firms.pdf",
+        "source_title": "World Bank"
+    },
+    {
+        "claim": "The informal use of AI tools is prevalent, with over 90% of employees in surveyed firms using personal AI tools for work tasks, indicating a faster individual adoption than organizational.",
+        "source_url": "https://www.oecd.org/en/publications/artificial-intelligence-and-competitive-dynamics-in-downstream-markets_ccf0624a-en/full-report/component-5.html",
+        "source_title": "OECD"
+    },
+    {
+        "claim": "A significant portion of the workforce perceives productivity gains from AI coding assistants, with 88% reporting improved efficiency.",
+        "source_url": "https://arxiv.org/html/2601.20112v1",
+        "source_title": "arXiv"
+    },
+    {
+        "claim": "The impact of AI on jobs includes both displacement of routine roles and the creation of new, higher-value positions, necessitating reskilling efforts.",
+        "source_url": "https://www.researchgate.net/publication/392723384_Forecasting_the_Impact_of_AI_on_India's_IT_Sector_Employment_A_Scenario_Matrix_Approach_to_2030",
+        "source_title": "ResearchGate"
+    }
+]
